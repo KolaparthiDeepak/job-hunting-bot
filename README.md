@@ -1,7 +1,6 @@
 # Job Hunting Bot (n8n) — Local Setup
 
-Local replica of the project from RoadsideCoder's video
-["I Built a Job Hunting Bot with n8n (Full Tutorial)"](https://youtu.be/L5OmrG7z44c).
+An automated LinkedIn job-hunting assistant built with [n8n](https://n8n.io).
 
 Every day at 5 PM the workflow:
 
@@ -64,7 +63,7 @@ Create a spreadsheet (e.g. "Job Search n8n") with two tabs:
   | Title | Company | Location | Link | Score | Description | Cover Letter |
   |---|---|---|---|---|---|---|
 
-Then in n8n, point **Get row(s) in sheet** at the *Filter* tab and **Append or update row in sheet** at the *Result* tab of *your* spreadsheet (the imported workflow still references the author's sheet).
+Then in n8n, point **Get row(s) in sheet** at the *Filter* tab and **Append or update row in sheet** at the *Result* tab of *your* spreadsheet (the imported workflow ships with placeholder sheet references).
 
 ### 3. Your resume
 
