@@ -1,0 +1,21 @@
+# --- SECRETS: never commit ---
+# n8n data dir: holds the encryption key (config) and database.sqlite with
+# your Google OAuth / Gemini / Telegram credentials. Committing this leaks them.
+.n8n/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+
+# --- Dependencies (reinstall with `npm install`) ---
+node_modules/
+
+# --- Portable Node.js runtime (machine-specific, ~200 MB) ---
+tools/
+
+# --- Misc ---
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+node-portable.zip
